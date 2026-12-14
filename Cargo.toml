@@ -19,11 +19,11 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Phong Vo <phong.vo@zerouniverse.io>", "ZeroUniverse Team"]
 license = "MIT"
-repository = "https://github.com/kzxl/ZeroIndustrial-rs"
+repository = "https://github.com/kzxl/zero-industrial-rs"
 categories = ["embedded", "science::robotics", "hardware-support"]
 
 [workspace.dependencies]
-zero-core = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0", default-features = false }
+zero-core = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0", default-features = false }
 
 zero-bus = { path = "crates/zero-bus", default-features = false }
 zero-motion = { path = "crates/zero-motion", default-features = false }

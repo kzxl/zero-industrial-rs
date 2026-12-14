@@ -3,7 +3,7 @@
 > **Deterministic `#![no_std]`-first Rust suites for industrial automation, EtherCAT/CANopen/Modbus fieldbuses, 6-DOF/SCARA robotics kinematics & dynamics, IEC 61131-3 Soft-PLC, ROS 2 DDS, and zero-copy SHM IPC.**
 
 [![Crates](https://img.shields.io/badge/Crates-9%20%2B%201%20Experimental-0284c7.svg)](Cargo.toml)
-[![Depends on](https://img.shields.io/badge/Core-ZeroCore--rs-64748b.svg)](https://github.com/kzxl/ZeroCore-rs)
+[![Depends on](https://img.shields.io/badge/Core-zero-core--rs-64748b.svg)](https://github.com/kzxl/zero-core-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -32,9 +32,9 @@
 
 ```toml
 [dependencies]
-zero-motion = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
-zero-ethercat = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
-zero-ipc = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
+zero-motion = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
+zero-ethercat = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
+zero-ipc = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
 ```
 
 ---

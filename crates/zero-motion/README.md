@@ -12,5 +12,5 @@ Robotics kinematics and 7-phase jerk-limited S-curve trajectory generator (`#![n
 
 ```toml
 [dependencies]
-zero-motion = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
+zero-motion = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
 ```

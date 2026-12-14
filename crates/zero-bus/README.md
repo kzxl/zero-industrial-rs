@@ -12,5 +12,5 @@ Real-time `#![no_std]` industrial fieldbus protocol suite.
 
 ```toml
 [dependencies]
-zero-bus = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
+zero-bus = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
 ```

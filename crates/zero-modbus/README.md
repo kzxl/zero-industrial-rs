@@ -13,5 +13,5 @@ Zero-allocation industrial Modbus RTU (Serial/RS485) and Modbus TCP protocol eng
 
 ```toml
 [dependencies]
-zero-modbus = { git = "https://github.com/kzxl/ZeroIndustrial-rs.git", tag = "v0.1.0" }
+zero-modbus = { git = "https://github.com/kzxl/zero-industrial-rs.git", tag = "v0.1.0" }
 ```
